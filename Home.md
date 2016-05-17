@@ -37,9 +37,26 @@ https://www.drchrono.com/api/
 https://bloomapi.com/?utm_source=badge
 for local, although they should be tiered-even if it takes a few min to look up, it justifies the placement of it.
 
+the process is what takes the longest-
+the engineers - they should do this beyond the business case bc its the right thing to do.
 
+classes
+Inheritance: what is the permission class level that would specify this?
+Private, that not every class permission would be given to Class B.
+Aggregation: one class has an object of another class - chat server aggregates chat room
+Utilization
 
- 
+      ChatServer          EMoticonAPI Integration
+User         ChatRoom
+             showemoticon()
+AdminUser
 
+class chat server:
+chatroom[]rooms
 
+EMR1Connector
+EMR2Connector
+EMR3FileParser
+
+patient Lookup
 
